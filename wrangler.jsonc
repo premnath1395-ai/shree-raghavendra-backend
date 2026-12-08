@@ -3,7 +3,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "shree-raghavendra-backend",
   "main": "index.js",
-  "compatibility_date": "2026-12-09",
+  "compatibility_date": "2026-12-08",
   "d1_databases": [
     {
       "binding": "DB",
