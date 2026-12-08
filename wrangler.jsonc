@@ -1,0 +1,14 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "shree-raghavendra-backend",
+  "main": "index.js",
+  "compatibility_date": "2026-12-09",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "shree-raghavendra-menu",
+      "database_id": "இங்கே_உங்கள்_42d8c0ac-4b0a-4de0-"
+    }
+  ]
+}
