@@ -1,0 +1,10 @@
+
+name = "shree-raghavendra-backend"
+main = "worker.js"
+compatibility_date = "2026-12-08"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "shree-raghavendra-menu"
+database_id = "42d8c0ac-4b0a-4de0-bc17-dcc7bee736ba
+"
